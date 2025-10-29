@@ -63,7 +63,7 @@
             this.button1.ForeColor = System.Drawing.SystemColors.HotTrack;
             this.button1.Location = new System.Drawing.Point(288, 194);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(225, 78);
+            this.button1.Size = new System.Drawing.Size(225, 80);
             this.button1.TabIndex = 2;
             this.button1.Text = "Авторизация";
             this.button1.UseVisualStyleBackColor = false;
